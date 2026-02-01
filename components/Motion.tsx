@@ -1,0 +1,20 @@
+"use client";
+
+import { motion } from "framer-motion";
+
+export const FadeUp = ({ children }: { children: React.ReactNode }) => (
+  <motion.div
+    initial={{ opacity: 0, y: 40 }}
+    whileInView={{ opacity: 1, y: 0 }}
+    viewport={{ once: true }}
+    transition={{ duration: 0.6, ease: "easeOut" }}
+  >
+    {children}
+  </motion.div>
+);
+
+export const HoverGlow = ({ children }: { children: React.ReactNode }) => (
+  <motion.div whileHover={{ scale: 1.05 }} transition={{ type: "spring" }}>
+    {children}
+  </motion.div>
+);

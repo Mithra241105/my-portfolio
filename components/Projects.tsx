@@ -13,6 +13,7 @@ const projects = [
   },
 ];
 
+
 export default function Projects() {
   return (
     <section id="projects" className="py-32 px-6">

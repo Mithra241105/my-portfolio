@@ -1,3 +1,8 @@
+import { FadeUp } from "@/components/Motion";
+
+<FadeUp>
+  <h1 className="text-5xl font-bold">Mithra S</h1>
+</FadeUp>
 export default function Hero() {
   return (
     <section

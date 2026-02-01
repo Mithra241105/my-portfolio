@@ -1,6 +1,10 @@
 "use client";
 import { useEffect, useState } from "react";
-
+import { useTheme } from "next-themes";
+const { theme, setTheme } = useTheme();
+<button onClick={() => setTheme(theme === "dark" ? "neon" : "dark")}>
+  ⚡
+</button>
 const links = [
   { id: "hero", label: "Home", icon: "🏠" },
   { id: "projects", label: "Projects", icon: "💼" },
